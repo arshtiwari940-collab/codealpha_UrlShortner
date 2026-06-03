@@ -1,6 +1,0 @@
-{
-  "name": "URL Shortener",
-  "description": "A professional, responsive URL shortener with real-time click tracking and analytics visualization.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
