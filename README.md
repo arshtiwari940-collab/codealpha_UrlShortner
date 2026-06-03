@@ -12,7 +12,7 @@ A full-stack web application that transforms long URLs into compact, easy-to-sha
 • Error handling and validation
 
 🛠 Tech Stack
-• Frontend: React.js, HTML, CSS, JavaScript
+• Frontend: React.js, HTML, CSS, JavaScript,typesript.
 • Backend: Node.js, Express.js
 • Database: MongoDB
 • Version Control: Git & GitHub
