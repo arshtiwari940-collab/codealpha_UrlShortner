@@ -1,20 +1,24 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+🚀 URL Shortener
 
-# Run and deploy your AI Studio app
+A full-stack web application that transforms long URLs into compact, easy-to-share links. Users can generate short URLs instantly and access the original links through seamless redirection.
 
-This contains everything you need to run your app locally.
+✨ Features
+• Shorten long URLs
+• Unique short code generation
+• Fast URL redirection
+• MongoDB database integration
+• REST API backend
+• Responsive user interface
+• Error handling and validation
 
-View your app in AI Studio: https://ai.studio/apps/fe65cebe-9306-4a3a-ba1f-8d3af4233d79
+🛠 Tech Stack
+• Frontend: React.js, HTML, CSS, JavaScript
+• Backend: Node.js, Express.js
+• Database: MongoDB
+• Version Control: Git & GitHub
 
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+📌 Use Cases
+• Link sharing
+• Social media posts
+• Marketing campaigns
+• URL management
